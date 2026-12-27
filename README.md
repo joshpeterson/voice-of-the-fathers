@@ -1,5 +1,13 @@
 # Voice of the Fathers
 
+> **This site has moved.** Voice of the Fathers is now part of
+> [averagecatholic.com](https://averagecatholic.com/) — the writings live at
+> [averagecatholic.com/fathers/](https://averagecatholic.com/fathers/), and
+> development continues in the
+> [joshpeterson/averagecatholic](https://github.com/joshpeterson/averagecatholic)
+> repository. This repository is archived, and voiceofthefathers.org now
+> redirects to the new site.
+
 This is the source code for
 [voiceofthefathers.org](https://voiceofthefathers.org). It is a as Jekyll
 website hosted via Github Pages.

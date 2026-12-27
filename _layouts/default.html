@@ -3,6 +3,19 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {% comment %}
+      Site moved: every page of the old site redirects to its new home on
+      averagecatholic.com. /authors/X maps to /fathers/X; all other pages
+      (home, about) go to the section root.
+    {% endcomment %}
+    {% if page.url == '/' or page.url == '/index.html' or page.url == '/about.html' or page.url == '/404.html' %}
+      {% assign redirect_url = 'https://averagecatholic.com/fathers/' %}
+    {% else %}
+      {% assign redirect_url = page.url | remove: '/authors' | remove: '.html' | prepend: 'https://averagecatholic.com/fathers' %}
+    {% endif %}
+    <meta http-equiv="refresh" content="0; url={{ redirect_url }}" />
+    <link rel="canonical" href="{{ redirect_url }}" />
+    <script>window.location.replace('{{ redirect_url }}');</script>
     <meta
       property="og:title"
       content="{% if page.title %}{{ page.title }}{% else %}Voice of the Fathers{% endif %}"
